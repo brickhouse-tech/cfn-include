@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [4.6.122](https://github.com/brickhouse-tech/cfn-include/compare/v4.6.121...v4.6.122) (2026-12-01)
+
+### Bug Fixes
+
+* **deps:** bump the all group with 3 updates ([c3bc225](https://github.com/brickhouse-tech/cfn-include/commit/c3bc225dd9ff779e83bdb9789de438f1689d44a0))
+
 ## [4.6.121](https://github.com/brickhouse-tech/cfn-include/compare/v4.6.120...v4.6.121) (2026-11-27)
 
 ### Bug Fixes
