@@ -2,6 +2,8 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [4.6.134](https://github.com/brickhouse-tech/cfn-include/compare/v4.6.133...v4.6.134) (2026-12-18)
+
 ## [4.6.133](https://github.com/brickhouse-tech/cfn-include/compare/v4.6.132...v4.6.133) (2026-12-17)
 
 ### Bug Fixes
