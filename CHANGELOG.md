@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [4.6.137](https://github.com/brickhouse-tech/cfn-include/compare/v4.6.136...v4.6.137) (2026-12-23)
+
+### Bug Fixes
+
+* **deps:** bump @aws-sdk/client-s3 ([5f5f229](https://github.com/brickhouse-tech/cfn-include/commit/5f5f2297632aa0a920d5fa994392927f3b59906a))
+
 ## [4.6.136](https://github.com/brickhouse-tech/cfn-include/compare/v4.6.135...v4.6.136) (2026-12-22)
 
 ### Bug Fixes
