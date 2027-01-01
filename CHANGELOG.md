@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [4.6.144](https://github.com/brickhouse-tech/cfn-include/compare/v4.6.143...v4.6.144) (2027-01-01)
+
+### Bug Fixes
+
+* **deps:** bump glob from 15.0.10 to 15.0.12 in the all group ([f0affa0](https://github.com/brickhouse-tech/cfn-include/commit/f0affa08fa71acacb8f4cf0a31a2609a982d58fc))
+
 ## [4.6.143](https://github.com/brickhouse-tech/cfn-include/compare/v4.6.142...v4.6.143) (2026-12-30)
 
 ### Bug Fixes
